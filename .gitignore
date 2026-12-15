@@ -1,0 +1,13 @@
+_build/
+venv/
+.vscode/
+
+dataset/Noticias/
+
+myst.yml
+melhoria.ipynb
+
+AtaDefesa_ThiagoOliveira.pdf
+CartaOrientador_Thiago_Oliveira.pdf
+Apresentaçao_TCC.pdf
+TCC_ThiagoOliveira.pdf
